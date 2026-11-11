@@ -211,7 +211,7 @@ story = [
       "questions, wrote the first exploratory analysis and reviewed each result. Claude helped with setup, "
       "code, chart design and drafting. When the first method for question 1 overstated the extra sales, "
       "we caught it and replaced it with the England and Wales comparison used here."),
-    p("Code, notebooks and full method: see the project repository on GitHub."),
+    p('Code, notebooks and full method: <link href="https://github.com/mhmkhajenasir/data-analysis-portfolio/tree/main/projects/uk-stamp-duty-deadline" color="#2a78d6">github.com/mhmkhajenasir/data-analysis-portfolio</link>'),
     Spacer(1, 10),
     p("Contains HM Land Registry data © Crown copyright and database right 2026. This data is licensed "
       "under the Open Government Licence v3.0. Stamp duty rules: GOV.UK. Land Transaction Tax rules: "
