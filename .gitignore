@@ -1,0 +1,8 @@
+# Raw and derived data are reproducible via scripts/01_download.py
+data/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

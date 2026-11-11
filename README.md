@@ -1,0 +1,21 @@
+# Data Analysis Portfolio
+
+Independent analyses of public datasets, using Python, SQL and Jupyter notebooks.
+
+## Projects
+
+| Project | Question | Status |
+|---|---|---|
+| [UK stamp duty deadline](projects/uk-stamp-duty-deadline) | How did the April 2025 stamp duty change affect house sales in England? Python, SQL (DuckDB), a control group comparison | Complete |
+
+## Setup
+
+Each project has its own folder under `projects/`, and all projects share one Python environment.
+
+```bash
+python -m venv .venv
+.venv\Scripts\python.exe -m pip install -r requirements.txt
+.venv\Scripts\jupyter-lab.exe
+```
+
+Raw data is not stored in this repository. Each project includes a notebook that downloads it.
