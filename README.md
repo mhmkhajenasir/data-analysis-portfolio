@@ -7,6 +7,7 @@ Independent analyses of public datasets, using Python, SQL and Jupyter notebooks
 | Project | Question | Status |
 |---|---|---|
 | [UK stamp duty deadline](projects/uk-stamp-duty-deadline) | How did the April 2025 stamp duty change affect house sales in England? Python, SQL (DuckDB), a control group comparison | Complete |
+| [UK real pay](projects/uk-real-pay) | Has UK pay recovered from 2008 after inflation, and where? Python, APIs (Nomis, ONS), confidence intervals, regression | Complete |
 
 ## Setup
 
