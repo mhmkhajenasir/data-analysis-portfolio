@@ -10,6 +10,8 @@ Has pay in the UK recovered from the 2008 financial crisis once inflation is tak
 
 ![UK real median pay compared with 2008](figures/uk_real_pay_vs_2008.png)
 
+📄 **[Read the 5-page PDF report](report/uk_real_pay_report.pdf)**
+
 ## Findings
 
 ### 1. Real pay is still just below 2008
